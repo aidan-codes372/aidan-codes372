@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hey, I'm Aidan 👋
 
-<!--
-**aidan-codes372/aidan-codes372** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer interested in AI infrastructure,
+distributed systems, and developer tools.
 
-Here are some ideas to get you started:
+I'm the co-creator of **PenguinBox**, a self-hosted
+execution platform for long-running AI agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Read our technical case study →](CASE_STUDY_URL)**
+
+### Other projects
+
+- **Behavioral Interview Coach** — RAG-powered interview
+  evaluation using a dataset of 50K+ records.
+- **RequestBin** — Real-time webhook inspection platform
+  deployed on AWS.
+
+[LinkedIn](https://linkedin.com/in/aidan372) |
+[Email](mailto:aidan.e.tech@gmail.com)
